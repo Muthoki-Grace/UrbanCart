@@ -1,0 +1,211 @@
+
+.payment-page {
+    min-height: 100vh;
+    background: #f3f7fc;
+    padding: 65px 7%;
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.payment-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+/* Left information section */
+.payment-info {
+    color: #263445;
+}
+
+.payment-tag {
+    display: inline-block;
+    background: #dceeff;
+    color: #1765a3;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.payment-info h1 {
+    color: #123b69;
+    font-size: 42px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.payment-info > p {
+    color: #64748b;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.payment-benefit {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 18px;
+    color: #35485e;
+    font-weight: 500;
+}
+
+.benefit-icon {
+    background: #dceeff;
+    color: #1765a3;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* Payment card */
+.payment-card {
+    background: white;
+    padding: 38px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(18, 59, 105, 0.10);
+}
+
+.payment-card-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.mpesa-logo {
+    display: inline-block;
+    background: #e6f5ec;
+    color: #168348;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.payment-card-header h2 {
+    color: #123b69;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.payment-card-header p {
+    color: #7b8b9c;
+    font-size: 14px;
+}
+
+/* Form */
+.payment-form-group {
+    margin-bottom: 23px;
+}
+
+.payment-form-group label {
+    display: block;
+    color: #263445;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.payment-form-group input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d7e1ed;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.payment-form-group input:focus {
+    border-color: #287dbb;
+    box-shadow: 0 0 0 3px rgba(40, 125, 187, 0.12);
+}
+
+.payment-form-group small {
+    display: block;
+    margin-top: 8px;
+    color: #8392a3;
+    font-size: 12px;
+}
+
+/* Security information */
+.payment-security {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f0f6fc;
+    padding: 13px;
+    border-radius: 8px;
+    margin-bottom: 23px;
+}
+
+.payment-security p {
+    color: #536477;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Submit button */
+.payment-submit {
+    width: 100%;
+    padding: 15px;
+    background: #1765a3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.payment-submit:hover:not(:disabled) {
+    background: #123b69;
+    transform: translateY(-2px);
+}
+
+.payment-submit:disabled {
+    background: #8baac5;
+    cursor: not-allowed;
+}
+
+.payment-footer {
+    text-align: center;
+    color: #9aa7b5;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .payment-page {
+        padding: 35px 5%;
+    }
+
+    .payment-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .payment-info h1 {
+        font-size: 32px;
+    }
+
+    .payment-card {
+        padding: 25px;
+    }
+}

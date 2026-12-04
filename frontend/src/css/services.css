@@ -1,0 +1,137 @@
+
+.services-page {
+    min-height: 100vh;
+    padding: 65px 7%;
+    background: #f3f7fc;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.services-header {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.services-tag {
+    display: inline-block;
+    padding: 9px 18px;
+    background: #dceeff;
+    color: #1765a3;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.services-header h1 {
+    color: #123b69;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.services-header p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Service cards */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(18, 59, 105, 0.07);
+    transition: 0.3s ease;
+    border-bottom: 4px solid transparent;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-bottom-color: #287dbb;
+    box-shadow: 0 12px 30px rgba(18, 59, 105, 0.13);
+}
+
+.service-icon {
+    width: 75px;
+    height: 75px;
+    background: #e7f2fc;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    margin: 0 auto 22px;
+}
+
+.service-card h3 {
+    color: #123b69;
+    font-size: 21px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.service-card p {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Bottom section */
+.services-bottom {
+    max-width: 850px;
+    margin: 65px auto 0;
+    padding: 35px;
+    background: #123b69;
+    color: white;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.services-bottom h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.services-bottom p {
+    color: #dceeff;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Responsive design */
+@media (max-width: 850px) {
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .services-page {
+        padding: 40px 5%;
+    }
+
+    .services-header h1 {
+        font-size: 28px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services-bottom {
+        padding: 25px;
+    }
+}
